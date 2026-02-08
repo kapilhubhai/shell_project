@@ -164,7 +164,7 @@ tail=new;
         free(old);
         }
   }
-  ////////////////////////////////
+///////////////////////////////
 T++;
 
 char *args[64];
@@ -183,9 +183,8 @@ int k=0;
 int left_side=1;
 int red=0;
 int der=0;
-while(C[in])///start here
+while(C[in])
 {
-//der=0;
     flag=1;
 while(C[in]!=' '&&C[in]!=';'&&C[in]!='|'&&C[in]!='\0')
 {
@@ -203,15 +202,12 @@ if(left_side)
 while(start<=end)
 {
     if(left_side){
-    //if(C[start]!='<'&&C[start]!='>')
 args[len][k++]=C[start];}
 else{
-  // if(C[start]!='<'&&C[start]!='>')
     args2[nlen][nk++]=C[start];
 }
 start++;
 }
-
 
 if(left_side){
     args[len][k]='\0';
@@ -222,7 +218,6 @@ if(left_side){
         nlen++;
         nk=0;
        }
-       ///problem here
 if(sa==';')
 {
     if(left_side)
@@ -252,19 +247,15 @@ flag=0;
      {
          in++;
          start=in;
-
      }
   continue;
-
-    }
+}
     if(sa==' ')
     {
           in++;
           start=in;
                 continue;
-                  
-
-        }
+                         }
  }
 if(flag&&left_side){
     if(red){
@@ -282,11 +273,5 @@ if(!left_side){
     args[len]=NULL;
   pip(args,args2);
 
+}}
 }
-
-
-
-
-
-}///while(1)
-}///end
